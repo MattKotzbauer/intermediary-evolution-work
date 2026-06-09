@@ -77,6 +77,9 @@ batched tensor operations, not arbitrary host-language code.
 
 ## Files
 
+- `experiments/`: historical scripts for the prototype experiments, sweeps, and
+  ablations.
+- `requirements.txt`: Python dependencies used by the historical scripts.
 - `docs/result-diagnosis.md`: why the previous results did not support the
   stronger claim.
 - `docs/next-experiments.md`: concrete experiment directions.
